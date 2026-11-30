@@ -1,11 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crea una partida – PocketBuddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
 </head>
 <body>
-    
+    <main class="pantalla">
+        <section class="targeta">
+            <h2>Crea la teva partida</h2>
+            <p class="targeta__intro">Tria un nom de jugador, una contrasenya i el nom de la mascota.</p>
+            <form id="form-registre" action="#" method="post">
+                <div class="camp">
+                    <label for="nom-jugador">Nom del jugador</label>
+                    <input type="text" id="nom-jugador" name="nom_jugador" placeholder="Jugador1" maxlength="20" minlength="2" required autocomplete="username">
+                </div>
+                <div class="camp">
+                    <label for="contrasenya">Contrasenya</label>
+                    <input type="password" id="contrasenya" name="contrasenya" minlength="6" required autocomplete="new-password">
+                    <span class="camp__ajuda">Com a mínim 6 caràcters.</span>
+                </div>
+                <div class="camp">
+                    <label for="nom-mascota">Nom de la mascota</label>
+                    <input type="text" id="nom-mascota" name="nom_mascota" placeholder="Bubu" maxlength="20" minlength="2" required>
+                </div>
+                <p id="form-message" class="missatge" role="status" aria-live="polite" hidden></p>
+                <button type="submit" class="boto boto--ample">Crea la partida</button>
+            </form>
+        </section>
+        <p class="peu">Ja tens un compte? <a class="enllac" href="./Login.html">Inicia sessió</a></p>
+        <p class="peu"><a class="enllac" href="../index.html">Torna a l’inici</a></p>
+    </main>
+    <script src="../JS/script.js"></script>
+    <script src="../JS/Sign_up.js"></script>
 </body>
 </html>

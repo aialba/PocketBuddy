@@ -1,11 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bany – PocketBuddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
 </head>
-<body>
-    
+<body class="joc" data-room="bath">
+    <header class="barra-superior">
+        <a class="marca" href="../index.html">PocketBuddy</a>
+        <nav class="navegacio" aria-label="Habitacions">
+            <a href="./Cocina.html" data-room-link="kitchen">Cuina</a><a href="./Baño.html" data-room-link="bath">Bany</a><a href="./Sala_de_juegos.html" data-room-link="games">Jocs</a><a href="./Habitacion.html" data-room-link="bedroom">Dormitori</a>
+        </nav>
+        <button class="boto boto--sortir" type="button" data-action="logout">Surt</button>
+    </header>
+    <main class="joc-layout" data-game-root>
+        <aside class="panell-mascota" aria-label="Estat de la mascota">
+            <p class="eyebrow">Acompanyant</p><h2 data-pet-name>...</h2><p class="jugador">Partida de <strong data-player-name>...</strong></p>
+            <div class="monedes"><span>Monedes</span><strong data-coins>0</strong></div>
+            <ul class="llista-estadistiques"><li><span>Gana</span><span class="barra"><span data-stat-bar="hunger"></span></span><strong data-stat="hunger"></strong></li><li><span>Higiene</span><span class="barra"><span data-stat-bar="hygiene"></span></span><strong data-stat="hygiene"></strong></li><li><span>Felicitat</span><span class="barra"><span data-stat-bar="happiness"></span></span><strong data-stat="happiness"></strong></li><li><span>Energia</span><span class="barra"><span data-stat-bar="energy"></span></span><strong data-stat="energy"></strong></li></ul>
+            <p id="save-status" class="missatge missatge--quiet" role="status" aria-live="polite" hidden></p><p id="game-error" class="missatge missatge--error" role="alert" hidden></p>
+        </aside>
+        <section class="habitacio habitacio--bany">
+            <div class="habitacio__cap"><div><p class="eyebrow">PocketBuddy / Habitacions</p><h1>Bany</h1></div><p>Un bany ràpid deixa la mascota neta i desperta.</p></div>
+            <section class="zona-joc zona-joc--protagonista"><div class="icona-habitacio" aria-hidden="true">◌</div><h2>Hora de rentar-se</h2><p>La higiene puja 30 punts. El bany consumeix una mica d’energia.</p><button class="boto" type="button" data-action="bath">Banya la mascota</button></section>
+        </section>
+    </main>
+    <script src="../JS/script.js"></script><script src="../JS/Baño.js"></script>
 </body>
 </html>

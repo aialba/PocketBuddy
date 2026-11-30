@@ -172,3 +172,337 @@ input:focus-visible {
   font-size: 1rem;
 }
 
+/* ---------- Partida ---------- */
+
+.joc {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 42rem 18rem at 88% 100%, #9edcba 0 58%, transparent 59%),
+    linear-gradient(145deg, #d9f3fb, #b6e3f2 58%, #a5d9ec);
+}
+
+.barra-superior {
+  min-height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem clamp(1rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.84);
+  border-bottom: 2px solid var(--tinta);
+}
+
+.marca {
+  flex: 0 0 auto;
+  color: var(--tinta);
+  font: 600 1.65rem/1 var(--font-titol);
+  text-decoration: none;
+}
+
+.navegacio {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.navegacio a {
+  padding: 0.55rem 0.9rem;
+  color: var(--tinta);
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 0.75rem;
+}
+
+.navegacio a:hover,
+.navegacio a.is-active {
+  background: var(--sol);
+}
+
+.boto--sortir {
+  padding: 0.45rem 0.8rem;
+  font-size: 1rem;
+  box-shadow: 0 0.2rem 0 var(--tinta);
+}
+
+.joc-layout {
+  width: min(76rem, 100%);
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2rem);
+  display: grid;
+  grid-template-columns: minmax(14rem, 19rem) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+}
+
+.panell-mascota,
+.zona-joc {
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid var(--tinta);
+  border-radius: 1rem;
+  box-shadow: 0 0.3rem 0 var(--tinta);
+}
+
+.panell-mascota {
+  position: sticky;
+  top: 1rem;
+  padding: 1.25rem;
+}
+
+.panell-mascota h2 {
+  margin: 0.15rem 0 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: #526284;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.jugador {
+  margin: 0.25rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.monedes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0.8rem;
+  background: #fff3b7;
+  border: 1px solid var(--tinta);
+  border-radius: 0.65rem;
+}
+
+.monedes strong {
+  font: 600 1.25rem var(--font-titol);
+}
+
+.llista-estadistiques {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.llista-estadistiques li {
+  display: grid;
+  grid-template-columns: 5.2rem minmax(2rem, 1fr) 2.7rem;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.llista-estadistiques strong {
+  text-align: right;
+}
+
+.barra {
+  height: 0.75rem;
+  overflow: hidden;
+  background: #e8edf2;
+  border: 1px solid var(--tinta);
+  border-radius: 1rem;
+}
+
+.barra > span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--menta);
+  transition: width 180ms ease-out;
+}
+
+.habitacio {
+  min-width: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.habitacio__cap {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0.15rem;
+}
+
+.habitacio__cap h1 {
+  font-size: 2.5rem;
+}
+
+.habitacio__cap > p {
+  max-width: 22rem;
+  margin: 0 0 0.2rem;
+}
+
+.zona-joc {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.zona-joc h2 {
+  margin-bottom: 0.85rem;
+  font-size: 1.5rem;
+}
+
+.zona-joc > p {
+  margin: 0.35rem 0 0.85rem;
+}
+
+.zona-joc--protagonista {
+  min-height: 19rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background: #fffdf5;
+}
+
+.zona-joc--protagonista h2 {
+  margin: 0.5rem 0 0;
+  font-size: 1.8rem;
+}
+
+.icona-habitacio {
+  width: 4.5rem;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  color: var(--tinta);
+  font: 600 2.6rem/1 var(--font-titol);
+  background: var(--sol);
+  border: 2px solid var(--tinta);
+  border-radius: 1.25rem;
+}
+
+.llista-menjar {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.food-item {
+  min-height: 3.5rem;
+  display: grid;
+  grid-template-columns: minmax(5rem, 1fr) 2.5rem auto auto;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.6rem;
+  background: #f1fbff;
+  border: 1px solid #9db4c5;
+  border-radius: 0.65rem;
+}
+
+.food-item small {
+  display: block;
+  color: #526284;
+  font-size: 0.8rem;
+}
+
+.food-item__quantity {
+  font-weight: 800;
+  text-align: center;
+}
+
+.boto--petit {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.95rem;
+  box-shadow: 0 0.18rem 0 var(--tinta);
+}
+
+.boto--verd {
+  background: var(--menta);
+}
+
+.boto--alternatiu {
+  background: var(--rosa);
+}
+
+.boto:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fila-eines {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.missatge {
+  padding: 0.55rem 0.75rem;
+  color: #17593e;
+  background: #e3f6eb;
+  border-radius: 0.55rem;
+  font-size: 0.95rem;
+}
+
+.missatge--error {
+  color: #792d24;
+  background: #ffebe6;
+}
+
+.missatge--quiet {
+  margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  .barra-superior {
+    flex-wrap: wrap;
+  }
+
+  .marca {
+    margin-right: auto;
+  }
+
+  .navegacio {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .navegacio a {
+    padding: 0.45rem 0.55rem;
+    font-size: 0.95rem;
+  }
+
+  .joc-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .panell-mascota {
+    position: static;
+  }
+
+    .llista-estadistiques {
+      grid-template-columns: 1fr;
+    }
+
+  .habitacio__cap {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .food-item {
+    grid-template-columns: minmax(4rem, 1fr) 1.5rem auto auto;
+    gap: 0.3rem;
+    padding: 0.4rem;
+  }
+
+  .food-item .boto {
+    padding: 0.3rem 0.45rem;
+    font-size: 0.85rem;
+  }
+
+}
+
