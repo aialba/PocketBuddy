@@ -1,0 +1,20 @@
+[
+  {
+    "id": "poma",
+    "name": "Poma",
+    "price": 5,
+    "hunger": 20
+  },
+  {
+    "id": "pera",
+    "name": "Pera",
+    "price": 7,
+    "hunger": 25
+  },
+  {
+    "id": "pa",
+    "name": "Pa",
+    "price": 10,
+    "hunger": 35
+  }
+]
